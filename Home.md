@@ -1,8 +1,11 @@
-## Giva Bot
+# Giva Bot
+
+[![Discord Bots](https://top.gg/api/widget/status/764096286202265630.svg?noavatar=true)](https://top.gg/bot/764096286202265630)
+[![Discord Bots](https://top.gg/api/widget/owner/764096286202265630.svg?noavatar=true)](https://top.gg/bot/764096286202265630)
 
 A Powerful multipurpose open source Discord Bot with over than 100+ commands!
 
-Coded in Javascript with [Discord.js](https://discord.js.org) by [NodoY5](https://github.com/NodoY5) including spaghetti code!
+Coded in Javascript with [Discord.js](https://discord.js.org) by [NodoY5](https://github.com/NodoY5) & [SquadX2021](https://github.com/SquadXX) using [Node.js](https://nodejs.org/)!
 
 > Feel free to add a star ⭐ to the repository to promote the Bot and the project iteself!
 
@@ -38,8 +41,12 @@ You must follow the [Installation Guide](docs/installation.md) to properly insta
 
 > Don't worry, it's fast and simple if you follow the guide!
 
+### Credits
+
+[@NodoY5](https://github.com/NodoY5) for whole main project.  
+[@SquadX2021](https://github.com/SquadXX) for many commands.  
+@0_0 for the node.js framework used.
+
 ## License
 
 > Giva Bot is licensed under the MIT License . See the file [LICENSE](LICENSE) for more information. If you plan to use any part of this source code in your own bot, I would be grateful if you would include some form of credit somewhere.
-
-
